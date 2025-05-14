@@ -1,0 +1,11 @@
+Bank Logo Images
+
+To complete the payment selection page, please add the following bank logo images to this directory:
+
+1. bca.png
+2. bni.png
+3. bri.png
+4. mandiri.png
+5. permata.png
+
+These should be simple logo images with dimensions around 200x80 pixels. 
